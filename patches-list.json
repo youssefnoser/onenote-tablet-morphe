@@ -19,7 +19,7 @@
           "targets": [
             {
               "version": "16.0.20625.20070",
-              "versionCodes": [1807431211],
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": 33,
               "description": null
@@ -46,7 +46,7 @@
           "targets": [
             {
               "version": "16.0.20625.20070",
-              "versionCodes": [1807431211],
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": 33,
               "description": null
