@@ -1,10 +1,10 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.0.0",
+  "version": "1.3.0",
   "patches": [
     {
-      "name": "OneNote Non-Root Native",
-      "description": "Patches libplat.so anti-tamper check for re-signed non-root OneNote.",
+      "name": "Adaptive sidebar",
+      "description": "Replace OneNote's multi-pane navigation with an adaptive collapsible sidebar.",
       "default": true,
       "category": null,
       "compatiblePackages": [
@@ -15,12 +15,19 @@
           "apkFileType": "APKM",
           "appIconColor": "#7719AA",
           "signatures": null,
-          "formFactor": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
               "version": "16.0.20625.20070",
               "versionCodes": null,
               "isExperimental": false,
+              "minSdk": 33,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
               "minSdk": 33,
               "description": null
             }
@@ -30,8 +37,8 @@
       "options": []
     },
     {
-      "name": "OneNote Tablet Workspace",
-      "description": "Adds the adaptive sidebar, floating ribbon, ink tools, stylus and canvas controls, notebook and section dialogs, sync indicators, and sharper PDF printouts.",
+      "name": "Enhanced lasso gestures",
+      "description": "Throttle lasso drag updates and prevent palm/multi-touch glitches during lasso selection.",
       "default": true,
       "category": null,
       "compatiblePackages": [
@@ -42,12 +49,427 @@
           "apkFileType": "APKM",
           "appIconColor": "#7719AA",
           "signatures": null,
-          "formFactor": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
               "version": "16.0.20625.20070",
               "versionCodes": null,
               "isExperimental": false,
+              "minSdk": 33,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": 33,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Floating ribbon and ink tools",
+      "description": "Replace the top ribbon with a floating frosted toolbar and custom ink picker.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.microsoft.office.onenote",
+          "name": "Microsoft OneNote",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#7719AA",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "16.0.20625.20070",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 33,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": 33,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Fullscreen workspace",
+      "description": "Hide system bars while taking notes in fullscreen mode.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.microsoft.office.onenote",
+          "name": "Microsoft OneNote",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#7719AA",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "16.0.20625.20070",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 33,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": 33,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Hide broken shared page rename",
+      "description": "Remove the non-functional rename entry from the shared page overflow menu.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.microsoft.office.onenote",
+          "name": "Microsoft OneNote",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#7719AA",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "16.0.20625.20070",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 33,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": 33,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Notebook creation dialog",
+      "description": "Use a themed frosted dialog for creating notebooks.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.microsoft.office.onenote",
+          "name": "Microsoft OneNote",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#7719AA",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "16.0.20625.20070",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 33,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": 33,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Notebook navigation styling",
+      "description": "Apply Material rounded highlight selectors to notebook, section, and page rows.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.microsoft.office.onenote",
+          "name": "Microsoft OneNote",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#7719AA",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "16.0.20625.20070",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 33,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": 33,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "OneNote Non-Root Native",
+      "description": "Patches the libplat.so anti-tamper check for re-signed non-root OneNote (arm64-v8a, armeabi-v7a, x86_64).",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.microsoft.office.onenote",
+          "name": "Microsoft OneNote",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#7719AA",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "16.0.20625.20070",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 33,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": 33,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Section creation and rename dialog",
+      "description": "Use a themed frosted dialog for creating and renaming sections.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.microsoft.office.onenote",
+          "name": "Microsoft OneNote",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#7719AA",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "16.0.20625.20070",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 33,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": 33,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Sharper PDF printouts",
+      "description": "Render inserted PDF printouts at higher resolution.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.microsoft.office.onenote",
+          "name": "Microsoft OneNote",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#7719AA",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "16.0.20625.20070",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 33,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": 33,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Single-confirmation sidebar delete",
+      "description": "Confirm sidebar deletes inline instead of showing a second native confirmation dialog.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.microsoft.office.onenote",
+          "name": "Microsoft OneNote",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#7719AA",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "16.0.20625.20070",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 33,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": 33,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Stylus-only drawing",
+      "description": "Route finger touches to pan and zoom while keeping stylus input for ink.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.microsoft.office.onenote",
+          "name": "Microsoft OneNote",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#7719AA",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "16.0.20625.20070",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 33,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": 33,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Suppress canvas keyboard",
+      "description": "Keep the soft keyboard hidden when tapping the note canvas.",
+      "default": false,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.microsoft.office.onenote",
+          "name": "Microsoft OneNote",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#7719AA",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "16.0.20625.20070",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 33,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": 33,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Sync status indicators",
+      "description": "Show live notebook and section sync indicators in the sidebar and canvas.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.microsoft.office.onenote",
+          "name": "Microsoft OneNote",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#7719AA",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "16.0.20625.20070",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 33,
+              "description": null
+            },
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": true,
               "minSdk": 33,
               "description": null
             }

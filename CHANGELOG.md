@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.3.0](https://github.com/youssefnoser/onenote-tablet-morphe/compare/v1.0.0...v1.3.0) (2026-12-01)
+
+### Features
+
+* **Modular feature patches:** Split the tablet workspace into 13 individually selectable patches (adaptive sidebar, notebook navigation styling, floating ribbon and ink tools, sync status indicators, notebook/section dialogs, shared page menu cleanup, single-confirmation sidebar delete, enhanced lasso gestures, stylus-only drawing, suppress canvas keyboard, sharper PDF printouts, and fullscreen workspace).
+* **Multi-ABI non-root support:** Reimplemented **OneNote Non-Root Native** using symbol-based ELF scanning across `arm64-v8a`, `armeabi-v7a`, and `x86_64` for Microsoft OneNote `16.0.20625.20070` (with experimental support for newer versions).
+
+### Bug Fixes & Improvements
+
+* Cached reflective method lookups to eliminate per-touch reflection overhead during lasso and stylus input.
+* Fixed silent failure when creating a notebook under an account without a unique ID.
+* Tightened patch-time symbol fingerprinting to fail explicitly instead of falling back to heuristics, and pruned unused symbols and dead runtime fallbacks.
+
 ## [1.0.0](https://github.com/youssefnoser/onenote-tablet-morphe/releases/tag/v1.0.0) (2026-11-30)
 
 ### Features
