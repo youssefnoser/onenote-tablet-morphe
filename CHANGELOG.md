@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.3.2](https://github.com/youssefnoser/onenote-tablet-morphe/compare/v1.3.1...v1.3.2) (2026-12-01)
+
+### Features
+
+* **Single Tablet Workspace patch:** Merged the 13 feature patches back into one default-on **OneNote Tablet Workspace** patch: adaptive sidebar, floating ribbon and ink tools, sync status, themed notebook and section dialogs, inline sidebar delete, shared page rename fix, lasso and stylus input, sharper PDF printouts, fullscreen, and navigation styling. **OneNote Non-Root Native** stays a separate patch and is pulled in automatically.
+* Stylus-only drawing, fullscreen, sharper PDF printouts, and canvas keyboard suppression are now switches in the floating ribbon's Settings menu, all on by default.
+
+### Bug Fixes
+
+* Fixed builds patched without the adaptive sidebar losing the floating ribbon and any way back to the notebook list from the canvas.
+
 ## [1.3.1](https://github.com/youssefnoser/onenote-tablet-morphe/compare/v1.3.0...v1.3.1) (2026-12-01)
 
 ### Bug Fixes
