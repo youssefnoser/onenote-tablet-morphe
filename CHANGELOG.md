@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.1](https://github.com/youssefnoser/onenote-tablet-morphe/compare/v1.3.0...v1.3.1) (2026-12-01)
+
+### Bug Fixes
+
+* Fixed a startup crash (`VerifyError` in `ONMApplication.attachBaseContext`) caused by injecting the tablet runtime hook after the method had reused its `this` register; the hook now runs immediately after `super.attachBaseContext`.
+* Fixed adaptive-sidebar hooks that read overwritten parameter registers before returning, which could fail verification or deliver the wrong activity/fragment.
+
 ## [1.3.0](https://github.com/youssefnoser/onenote-tablet-morphe/compare/v1.0.0...v1.3.0) (2026-12-01)
 
 ### Features
